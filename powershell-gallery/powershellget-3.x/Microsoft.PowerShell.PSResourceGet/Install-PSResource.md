@@ -65,9 +65,8 @@ import the new version or start a new session to use the updated module. For mor
 [Import-Module](xref:Microsoft.PowerShell.Core.Import-Module).
 
 > [!NOTE]
-> `Install-PSResource` doesn't install dependent resources from repositories that use the NuGet v3
-> protocol. You must install the dependent resources individually. We intend to add this feature in
-> a future release.
+> Starting in PSResourceGet 1.2.0-preview1, `Install-PSResource` installs dependencies for resources
+> from NuGet v3 repositories. Use **SkipDependencyCheck** to skip installing dependencies.
 
 Beginning with PSResourceGet v1.3.0-preview2 adds two new features:
 
